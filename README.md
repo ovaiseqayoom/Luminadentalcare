@@ -17,8 +17,8 @@ This project is built as a **production-grade frontend system**, suitable for li
 🔗 **Lumina Dental Care – Live Application**  
 https://luminasdental.web.app
 
-🔗 **Developer / Agency Website (ASTRYX Tech & Digital)**  
-https://getastryx.vercel.app
+🔗 **Developer Ovaise Qayoom)**  
+https://www.kallis.in
 
 ---
 
@@ -109,5 +109,5 @@ Ensure the following are installed:
 Clone the repository:
 
 ```bash
-git clone https://github.com/Astryxio/Luminadentalcare.git
+git clone https://github.com/ovaiseqayoom/Luminadentalcare.git
 cd Luminadentalcare
